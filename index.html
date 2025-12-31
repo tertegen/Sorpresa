@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti Mi Amor ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Corazones flotantes de fondo -->
+    <div class="hearts-background">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <!-- Sección de bienvenida -->
+    <section class="welcome-section">
+        <div class="container">
+            <h1 class="main-title">Para la Persona Más Especial</h1>
+            <p class="subtitle">Un pequeño collage de nuestros momentos juntos</p>
+            <button class="btn-start" onclick="scrollToGallery()">Ver Sorpresa ✨</button>
+        </div>
+    </section>
+
+    <!-- Contador de días juntos -->
+    <section class="counter-section">
+        <div class="container">
+            <h2 class="section-title">Llevamos Juntos</h2>
+            <div class="counter-grid">
+                <div class="counter-box">
+                    <span class="counter-number" id="days">0</span>
+                    <span class="counter-label">Días</span>
+                </div>
+                <div class="counter-box">
+                    <span class="counter-number" id="hours">0</span>
+                    <span class="counter-label">Horas</span>
+                </div>
+                <div class="counter-box">
+                    <span class="counter-number" id="minutes">0</span>
+                    <span class="counter-label">Minutos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería de fotos -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Nuestros Momentos Especiales</h2>
+            <div class="photo-grid">
+                <!-- Foto 1 -->
+                <div class="photo-card" onclick="openModal(0)">
+                    <img src="images/1.jpeg" alt="Foto 1" style="width: 100%; height: 400px; object-fit: cover;">
+                    <div class="photo-caption">
+                        <p>Nuestro primer momento juntos</p>
+                    </div>
+                </div>
+
+                <!-- Foto 2 -->
+                <div class="photo-card" onclick="openModal(1)">
+                    <img src="images/2.jpeg" alt="Foto 2" style="width: 100%; height: 400px; object-fit: cover;">
+                    <div class="photo-caption">
+                        <p>Ese día que me hiciste sonreír</p>
+                    </div>
+                </div>
+
+                <!-- Foto 3 -->
+                <div class="photo-card" onclick="openModal(2)">
+                    <img src="images/3.jpeg" alt="Foto 3" style="width: 100%; height: 400px; object-fit: cover;">
+                    <div class="photo-caption">
+                        <p>Cuando supe que eres especial</p>
+                    </div>
+                </div>
+
+                <!-- Foto 4 -->
+                <div class="photo-card" onclick="openModal(3)">
+                    <img src="images/4.jpeg" alt="Foto 4" style="width: 100%; height: 400px; object-fit: cover;">
+                    <div class="photo-caption">
+                        <p>Un recuerdo hermoso</p>
+                    </div>
+                </div>
+
+                <!-- Foto 5 -->
+                <div class="photo-card" onclick="openModal(4)">
+                    <img src="images/5.jpeg" alt="Foto 5" style="width: 100%; height: 400px; object-fit: cover;">
+                    <div class="photo-caption">
+                        <p>Tu sonrisa que amo</p>
+                    </div>
+                </div>
+
+                <!-- Foto 6 -->
+                <div class="photo-card" onclick="openModal(5)">
+                    <div>
+                        <img src="images/6.jpeg" alt="Foto 6" style="width: 100%; height: 400px; object-fit: cover;">
+                    </div>
+                    <div class="photo-caption">
+                        <p>Juntos en la aventura</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Razones por las que te amo -->
+    <section class="reasons-section">
+        <div class="container">
+            <h2 class="section-title">Razones Por Las Que Me Encantassss</h2>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">💖</div>
+                    <h3>Tu Sonrisa</h3>
+                    <p>Ilumina mi día cada vez que la veo</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">🌟</div>
+                    <h3>Tu Forma de Ser</h3>
+                    <p>Eres única y especial en todos los sentidos</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">🎈</div>
+                    <h3>Tu Alegría</h3>
+                    <p>Contagias felicidad a donde sea que vayas</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">✨</div>
+                    <h3>Tu Apoyo</h3>
+                    <p>Siempre estás ahí cuando te necesito</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">🌸</div>
+                    <h3>Tu Belleza</h3>
+                    <p>Por dentro y por fuera eres hermosa</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">💝</div>
+                    <h3>Tu Amor</h3>
+                    <p>Me haces la persona más feliz del mundo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mensaje final -->
+    <section class="final-message">
+        <div class="container">
+            <div class="message-box">
+                <h2>Te quiero mi renegoncita hermosa ❤️</h2>
+                <p>No tengo palabras para expresar todo lo que siento por ti, este año acabo
+                    de una manera increible gracias a ti. Eres una persona maravillosa y este
+                    inicio de año quiero que sea un comienzo lleno de amor y felicidad para los dos
+                    te quiero muchitoooo mi vidaaa. Por un 2026 lleno de comidas deliciosas a lado.
+                </p>
+                <p class="signature">Con todo mi amor,<br><strong>Tu osito cariñosito</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal para ver fotos en grande -->
+    <div class="modal" id="photoModal" onclick="closeModal()">
+        <span class="close">&times;</span>
+        <div class="modal-content">
+            <div class="modal-image-container">
+                <img id="modalImage" src="" alt="Foto" style="max-width: 90vw; max-height: 90vh; object-fit: contain; border-radius: 10px;">
+            </div>
+            <p class="modal-caption" id="modalCaption"></p>
+        </div>
+        <button class="modal-nav prev" onclick="event.stopPropagation(); changePhoto(-1)">❮</button>
+        <button class="modal-nav next" onclick="event.stopPropagation(); changePhoto(1)">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
